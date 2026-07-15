@@ -12,4 +12,3 @@ build/
 *.db
 *.sqlite
 .env
-best_resnet_model.h5
